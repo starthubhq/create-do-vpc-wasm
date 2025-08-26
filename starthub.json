@@ -1,0 +1,15 @@
+{
+  "name": "create-do-vpc-wasm",
+  "version": "0.0.2",
+  "ref": "https://github.com/starthubhq/create-do-vpc-wasm/releases/download/v0.0.2/module.wasm",
+  "inputs": [
+    { "name": "do_access_token", "description": "DigitalOcean access token", "type": "string" },
+    { "name": "name",            "description": "VPC name",                  "type": "string", "default": "starthub-vpc" },
+    { "name": "region",          "description": "Region slug",               "type": "string", "default": "nyc1" },
+    { "name": "ip_range",        "description": "Optional CIDR (e.g. 10.0.0.0/20)", "type": "string" },
+    { "name": "description",     "description": "Optional description",      "type": "string" }
+  ],
+  "outputs": [
+    { "name": "vpc_id", "description": "ID of the created VPC", "type": "string" }
+  ]
+}
